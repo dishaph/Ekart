@@ -1,0 +1,134 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "iPhone 15 Pro",
+      "brand": "Apple",
+      "category": "Smartphones",
+      "price": 139999,
+      "stock": 48,
+      "description": "Experience the A17 Pro chip, titanium design, and exceptional camera performance.",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-15-pro-model-unselect-gallery-2-202309?wid=5120&hei=2880&fmt=p-jpg&qlt=80&.v=1692998301249"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S24 Ultra",
+      "brand": "Samsung",
+      "category": "Smartphones",
+      "price": 129999,
+      "stock": 47,
+      "description": "Flagship camera system, stunning AMOLED display, and AI-powered performance.",
+      "image": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-s928bzadins/gallery/in-galaxy-s24-ultra-5g-sm-s928bzadins-539013291?$650_519_PNG$"
+    },
+    {
+      "id": "3",
+      "name": "Sony WH-1000XM5 Headphones",
+      "brand": "Sony",
+      "category": "Audio",
+      "price": 29990,
+      "stock": 46,
+      "description": "Industry-leading noise cancellation with crystal clear sound and comfort.",
+      "image": "https://m.media-amazon.com/images/I/61uA2UVnYWL._SL1500_.jpg"
+    },
+    {
+      "id": "4",
+      "name": "MacBook Air M3",
+      "brand": "Apple",
+      "category": "Laptops",
+      "price": 114999,
+      "stock": 49,
+      "description": "Incredible power with Apple M3 chip in a thin, fanless design.",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/macbook-air-m3-13-midnight-gallery1-202310?wid=4000&hei=3072&fmt=jpeg&qlt=90&.v=1697034358253"
+    },
+    {
+      "id": "5",
+      "name": "Nike Air Zoom Pegasus 40",
+      "brand": "Nike",
+      "category": "Footwear",
+      "price": 10999,
+      "stock": 44,
+      "description": "Lightweight running shoes designed for comfort and durability.",
+      "image": "https://static.nike.com/a/images/t_default/9e83c3f7-2bda-45ef-8c44-2f31a688de8b/air-zoom-pegasus-40-road-running-shoes-vD9vRZ.png"
+    },
+    {
+      "id": "6",
+      "name": "Canon EOS R10 Mirrorless Camera",
+      "brand": "Canon",
+      "category": "Cameras",
+      "price": 85990,
+      "stock": 45,
+      "description": "Compact mirrorless camera with powerful APS-C sensor and 4K video recording.",
+      "image": "https://m.media-amazon.com/images/I/71qY2XnT0zL._SL1500_.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Dyson V15 Detect Vacuum Cleaner",
+      "brand": "Dyson",
+      "category": "Home Appliances",
+      "price": 65900,
+      "stock": 46,
+      "description": "Laser reveals microscopic dust, with advanced filtration and strong suction.",
+      "image": "https://m.media-amazon.com/images/I/61O-dV8wRRL._SL1500_.jpg"
+    },
+    {
+      "id": "8",
+      "name": "LG 55-inch OLED Smart TV",
+      "brand": "LG",
+      "category": "Television",
+      "price": 124990,
+      "stock": 47,
+      "description": "OLED display with 4K AI processor and Dolby Vision IQ for lifelike visuals.",
+      "image": "https://m.media-amazon.com/images/I/81fRAjL6v-L._SL1500_.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Apple Watch Series 9",
+      "brand": "Apple",
+      "category": "Wearables",
+      "price": 41990,
+      "stock": 48,
+      "description": "Track your health, workouts, and stay connected with a brilliant Retina display.",
+      "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/MYAL2_VW_PF+watch-40-alum-silver-nc-6s_VW_PF_WF_CO_GEO_IN?wid=4000&hei=3072&fmt=jpeg&qlt=90&.v=1694738459055"
+    },
+    {
+      "id": "10",
+      "name": "Boat Stone 1200 Bluetooth Speaker",
+      "brand": "Boat",
+      "category": "Audio",
+      "price": 3999,
+      "stock": 41,
+      "description": "Portable speaker with 14W stereo sound and up to 9 hours of playback.",
+      "image": "https://m.media-amazon.com/images/I/71sOKp6b6nL._SL1500_.jpg"
+    },
+    {
+      "id": "22a8",
+      "name": "sdtgbf",
+      "brand": "Disha",
+      "category": "dxzhx",
+      "price": 12450,
+      "stock": 12,
+      "description": "chkcvu ylg",
+      "image": ""
+    },
+    {
+      "id": "d572",
+      "name": "sdtgbf",
+      "brand": "DishaP",
+      "category": "dxzhx",
+      "price": 12450,
+      "stock": 0,
+      "description": "ujhbgo;hubpuij",
+      "image": ""
+    },
+    {
+      "id": "5a38",
+      "name": "Macbook",
+      "brand": "Apple",
+      "category": "dxzhx",
+      "price": 123,
+      "stock": 12,
+      "description": "Air macbook",
+      "image": ""
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+.add-product-container {
+  padding: 2rem 3rem;
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+.add-product-container h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 2rem;
+}
+.add-product-container .product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.add-product-container .product-form .form-group {
+  display: flex;
+  flex-direction: column;
+}
+.add-product-container .product-form .form-group label {
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+  color: #333;
+}
+.add-product-container .product-form .form-group input,
+.add-product-container .product-form .form-group textarea {
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border 0.2s ease;
+}
+.add-product-container .product-form .form-group input:focus,
+.add-product-container .product-form .form-group textarea:focus {
+  border-color: #007bff;
+  outline: none;
+}
+.add-product-container .product-form .form-group .error {
+  color: #dc3545;
+  font-size: 0.9rem;
+  margin-top: 0.2rem;
+}
+.add-product-container .product-form .form-row {
+  display: flex;
+  gap: 1rem;
+}
+.add-product-container .product-form .form-row .half {
+  flex: 1;
+}
+.add-product-container .product-form .btn-submit {
+  margin-top: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.8rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.add-product-container .product-form .btn-submit:hover {
+  background-color: #0056b3;
+}
+.add-product-container .product-form .btn-submit:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}/*# sourceMappingURL=AddProduct.css.map */

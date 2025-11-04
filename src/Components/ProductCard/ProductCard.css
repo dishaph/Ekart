@@ -1,0 +1,76 @@
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease-in-out;
+  padding: 1rem;
+  min-width: 300px;
+}
+.product-card:hover {
+  transform: translateY(-4px);
+}
+.product-card .product-image {
+  width: 100%;
+  height: 200px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  border-radius: 8px;
+  background: #f9fafb;
+  margin-bottom: 1rem;
+}
+.product-card .product-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.product-card .product-info .product-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.product-card .product-info .brand,
+.product-card .product-info .category,
+.product-card .product-info .rating,
+.product-card .product-info .desc {
+  color: #4b5563;
+  font-size: 0.9rem;
+}
+.product-card .product-info .desc {
+  height: 40px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.product-card .product-info .price {
+  color: #22c55e;
+  font-weight: 700;
+  margin-top: 0.3rem;
+}
+.product-card .product-info .stock-status {
+  font-weight: bold;
+  margin-top: 8px;
+}
+.product-card .product-info .in-stock {
+  color: green;
+}
+.product-card .product-info .out-of-stock {
+  color: red;
+}
+.product-card .product-info .add-btn {
+  margin-top: 10px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.product-card .product-info .add-btn:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+.product-card .product-info .add-btn:hover:not(:disabled) {
+  background-color: #005fa3;
+}/*# sourceMappingURL=ProductCard.css.map */

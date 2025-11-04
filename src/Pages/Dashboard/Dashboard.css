@@ -1,0 +1,72 @@
+.dashboard {
+  padding: 2rem;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+.dashboard h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+.dashboard .search-bar {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+.dashboard .search-bar input {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+.dashboard .search-bar input:focus {
+  outline: none;
+  border-color: #1976d2;
+  box-shadow: 0 0 5px rgba(25, 118, 210, 0.4);
+}
+.dashboard .no-results {
+  text-align: center;
+  color: #888;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+}
+.dashboard .MuiGrid-item {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+.dashboard .product-card {
+  animation: fadeInUp 0.4s ease-in-out;
+  max-width: 300px;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 1rem;
+  }
+  .dashboard h2 {
+    font-size: 1.6rem;
+  }
+  .dashboard .search-bar input {
+    max-width: 300px;
+  }
+}
+@media (max-width: 480px) {
+  .dashboard .search-bar input {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+}/*# sourceMappingURL=Dashboard.css.map */

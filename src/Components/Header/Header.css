@@ -1,0 +1,58 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: var(--card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: var(--primary);
+}
+.header nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.header nav a {
+  font-weight: 500;
+  color: var(--text);
+}
+.header nav a.active {
+  color: var(--primary);
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 2px;
+}
+.header .auth-section button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+.header .auth-section button.logout-btn {
+  background: crimson;
+}
+.header .auth-section button:hover {
+  opacity: 0.9;
+}
+.header .auth-section .cart-link {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.header .auth-section .cart-link .cart-badge {
+  background: #ef4444;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  margin-left: 0.3rem;
+  font-weight: bold;
+}/*# sourceMappingURL=Header.css.map */
